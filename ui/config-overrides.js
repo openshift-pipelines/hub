@@ -26,3 +26,20 @@ module.exports = function override(config) {
     })
     return config;
 }
+
+// react-scripts 5 bundles a Jest version whose resolver doesn't understand
+// react-router v7's package.json "exports" map, so `react-router/dom` fails
+// to resolve under test. Map it to the CJS build explicitly: Node 22's
+// require.resolve prefers the "module-sync" (ESM) condition here, which
+// Jest cannot parse, so the path is built from the package root instead.
+const path = require('path');
+module.exports.jest = function (config) {
+    config.moduleNameMapper = {
+        ...config.moduleNameMapper,
+        '^react-router/dom$': path.join(
+            path.dirname(require.resolve('react-router/package.json')),
+            'dist/development/dom-export.js'
+        )
+    };
+    return config;
+}

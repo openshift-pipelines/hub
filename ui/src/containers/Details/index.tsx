@@ -55,8 +55,8 @@ const Details: React.FC = observer(() => {
     <PageNotFound />
   ) : (
     <React.Fragment>
-      {resourceDetails()}
-      {scrollToTop()}
+      {(resourceDetails(), null)}
+      {(scrollToTop(), null)}
       <BasicDetails />
       <Description name={name as string} catalog={catalog as string} kind={kind as string} />
     </React.Fragment>

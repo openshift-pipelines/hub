@@ -1,5 +1,6 @@
 import React from 'react';
 import { mount } from 'enzyme';
+import { act } from 'react-dom/test-utils';
 import { when } from 'mobx';
 import { EmptyState, GalleryItem, Button } from '@patternfly/react-core';
 import { BrowserRouter as Router } from 'react-router-dom';
@@ -72,8 +73,10 @@ describe('Resource Component', () => {
         return !resources.isLoading;
       },
       () => {
-        setTimeout(() => {
-          resources.setSearch('asdf');
+        setTimeout(async () => {
+          await act(async () => {
+            resources.setSearch('asdf');
+          });
           const resource = resources.filteredResources;
           expect(resource.length).toBe(0);
 

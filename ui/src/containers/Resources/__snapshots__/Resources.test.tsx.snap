@@ -4,7 +4,7 @@ exports[`Resource Component should render the resources component 1`] = `
 "<Provider>
    
   <BrowserRouter>
-    <Router basename={[undefined]} location={{...}} navigationType=\\"REPLACE\\" navigator={{...}} future={[undefined]}>
+    <Router basename={[undefined]} location={{...}} navigationType=\\"POP\\" navigator={{...}} useTransitions={[undefined]}>
       <Memo()>
         <Gallery hasGutter={true} className=\\"hub-resource\\">
           <div className=\\"pf-l-gallery pf-m-gutter hub-resource\\">
@@ -12,7 +12,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/buildah\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/buildah\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-1\\">
                           <CardHeader>
@@ -114,7 +114,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/aws-cli\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/aws-cli\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-2\\">
                           <CardHeader>
@@ -215,7 +215,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/golang-build\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/golang-build\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-3\\">
                           <CardHeader>
@@ -316,7 +316,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/jenkins\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/jenkins\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-4\\">
                           <CardHeader>
@@ -422,7 +422,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/jib-maven\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/jib-maven\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-5\\">
                           <CardHeader>
@@ -524,7 +524,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/ansible-runner\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton/task/ansible-runner\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-6\\">
                           <CardHeader>
@@ -625,7 +625,7 @@ exports[`Resource Component should render the resources component 1`] = `
               <GalleryItem>
                 <div>
                   <Link to={{...}} className=\\"hub-card-link\\">
-                    <a className=\\"hub-card-link\\" href=\\"/tekton-hub/pipeline/hub\\" onClick={[Function: handleClick]} target={[undefined]}>
+                    <a className=\\"hub-card-link\\" href=\\"/tekton-hub/pipeline/hub\\" onClick={[Function: handleClick]} target={[undefined]} data-discover=\\"true\\">
                       <Card className=\\"hub-resource-card\\">
                         <article id=\\"\\" className=\\"pf-c-card hub-resource-card\\" tabIndex={[undefined]} data-ouia-component-type=\\"PF4/Card\\" data-ouia-safe={true} data-ouia-component-id=\\"OUIA-Generated-Card-7\\">
                           <CardHeader>
